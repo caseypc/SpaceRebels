@@ -1,0 +1,17 @@
+{
+  "name": "space-rebels",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A console-only spaceship survival puzzle game",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test",
+    "check": "node --check src/game.js && node --check src/main.js",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
